@@ -1,6 +1,3 @@
-# Adding Tiered Pressing Recipes through JSON Files
-
-
 # Adding Tiered Pressing Recipes through KubeJS
 ### Syntax: ``event.recipes.greate.pressing(output[], input)``
 
@@ -41,3 +38,31 @@
 - Accepts any number between ``0.0`` and ``1.0``, inclusive.
 
 - If this is omitted, no extra bonus will be applied to chance outputs.
+
+***
+
+# Adding Tiered Pressing Recipes through JSON Files
+    {
+      "type": "greate:crushing",
+      "recipeTier": "high",
+      "ingredients": [
+        {
+          "item": "minecraft:apple"
+        }
+      ],
+      "processingTime": 250,
+      "results": [
+        {
+          "item": "minecraft:diamond"
+        },
+        {
+          "chance": 0.25,
+          "item": "minecraft:stone"
+        },
+        {
+          "chance": 0.95,
+          "extraTierBonusChance": 0.05,
+          "item": "minecraft:cobblestone"
+        }
+      ]
+    }
