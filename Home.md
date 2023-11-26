@@ -1,1 +1,1 @@
-Welcome to the Greate wiki!
+## Welcome to the Greate wiki!
