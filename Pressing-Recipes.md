@@ -13,14 +13,14 @@
 ### .recipeTier() 
 - Minimum tier a machine must be to perform the recipe.
 
-- Accepts 'ultra_low', 'low', 'medium', etc. 
+- Accepts ``ultra_low``, ``low``, ``medium``, etc. 
 
-- Defaults to 'ultra_low' if not specified.
+- Defaults to ``ultra_low`` if not specified.
 
 ### .circuitNumber() 
 - Circuit number that a machine must be set as to perform the recipe.
 
-- Accepts any number between 0 and 32, inclusive. 
+- Accepts any number between ``0`` and ``32``, inclusive. 
 
 - If this is omitted, any circuit number will work.
 
