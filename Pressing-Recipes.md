@@ -38,6 +38,6 @@
     - recipeTier: low
     - 0.1 * (3 - 1) = 0.2 will be added to ``chance`` for the specified chance output.
 
-- Accepts any number between 0.0 and 1.0, inclusive.
+- Accepts any number between ``0.0`` and ``1.0``, inclusive.
 
 - If this is omitted, no extra bonus will be applied to chance outputs.
