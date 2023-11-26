@@ -61,7 +61,7 @@
         },
         {
           "chance": 0.95,
-          "extraTierBonusChance": 0.05,
+          "extraTierChance": 0.05,
           "item": "minecraft:cobblestone"
         }
       ]
