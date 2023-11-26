@@ -1,0 +1,1 @@
+## This wiki will cover how to add recipes using JSON files or KubeJS
