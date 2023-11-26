@@ -1,0 +1,1 @@
+## This wiki will discuss how to add recipes to Greate, either using JSON files or through KubeJS.
