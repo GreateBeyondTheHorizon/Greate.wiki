@@ -26,11 +26,11 @@
 
 - Must be used in combination with .withChance().
 
-- Formula: ``baseExtraChance`` * (``machineTier`` - ``recipeTier``)
+- Formula: ``extraTierChance`` * (``machineTier`` - ``recipeTier``)
 
 - Example: 
     - chance: 0.5
-    - baseExtraChance: 0.1
+    - extraTierChance: 0.1
     - machineTier: high
     - recipeTier: low
     - 0.1 * (3 - 1) = 0.2 will be added to ``chance`` for the specified chance output.
