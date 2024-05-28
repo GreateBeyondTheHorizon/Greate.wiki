@@ -3,11 +3,11 @@
 
 	ServerEvents.recipes(event => {
 	        //Single Items
-	        event.recipes.greate.milling('diamond', 'dirt').recipeTier('extreme')
+	        event.recipes.greate.milling('diamond', 'dirt').recipeTier(4)
 	        event.recipes.greate.milling(TieredOutputItem.of('diamond').withChance(0.9).withExtraTierChance(0.1), 'dirt')
 	
 	        //Item Tags
-	        event.recipes.greate.milling('diamond', '#forge:cobblestone').recipeTier('extreme')
+	        event.recipes.greate.milling('diamond', '#forge:cobblestone').recipeTier(4)
 	        event.recipes.greate.milling(TieredOutputItem.of('diamond').withChance(0.9).withExtraTierChance(0.1), '#forge:cobblestone')
 	})
 
@@ -18,7 +18,7 @@
 
     {
       "type": "greate:milling",
-      "recipeTier": "high",
+      "recipeTier": 3,
       "ingredients": [
         {
           "item": "minecraft:apple"
@@ -43,7 +43,7 @@
 ## Item Tags
     {
       "type": "greate:milling",
-      "recipeTier": "high",
+      "recipeTier": 3,
       "ingredients": [
         {
           "tag": "forge:cobblestone"
