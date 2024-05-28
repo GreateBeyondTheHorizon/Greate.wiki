@@ -3,12 +3,12 @@
 
     ServerEvents.recipes(event => {
             //Single Items
-            event.recipes.greate.crushing('diamond', 'dirt').recipeTier('extreme')
+            event.recipes.greate.crushing('diamond', 'dirt').recipeTier(4)
             event.recipes.greate.crushing('diamond', 'dirt').processingTime(200)
             event.recipes.greate.crushing(TieredOutputItem.of('diamond').withChance(0.9).withExtraTierChance(0.1), 'dirt')
 
             //Item Tags
-            event.recipes.greate.crushing('diamond', '#forge:cobblestone').recipeTier('extreme')
+            event.recipes.greate.crushing('diamond', '#forge:cobblestone').recipeTier(4)
             event.recipes.greate.crushing('diamond', '#forge:cobblestone').processingTime(200)
             event.recipes.greate.crushing(TieredOutputItem.of('diamond').withChance(0.9).withExtraTierChance(0.1), '#forge:cobblestone')
     })
@@ -17,10 +17,9 @@
 
 # Adding Tiered Crushing Recipes through JSON Files
 ## Single Items
-
     {
       "type": "greate:crushing",
-      "recipeTier": "high",
+      "recipeTier": 3,
       "processingTime": 200,
       "ingredients": [
         {
@@ -46,7 +45,7 @@
 ## Item Tags
     {
       "type": "greate:crushing",
-      "recipeTier": "high",
+      "recipeTier": 3,
       "processingTime": 200,
       "ingredients": [
         {
