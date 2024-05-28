@@ -3,12 +3,12 @@
 
 	ServerEvents.recipes(event => {
 	        //Single Items
-	        event.recipes.greate.pressing('diamond', 'dirt').recipeTier('extreme')
+	        event.recipes.greate.pressing('diamond', 'dirt').recipeTier(4)
 	        event.recipes.greate.pressing('diamond', 'dirt').circuitNumber(16)
 	        event.recipes.greate.pressing(TieredOutputItem.of('diamond').withChance(0.9).withExtraTierChance(0.1), 'dirt')
 	
 	        //Item Tags
-	        event.recipes.greate.pressing('diamond', '#forge:cobblestone').recipeTier('extreme')
+	        event.recipes.greate.pressing('diamond', '#forge:cobblestone').recipeTier('4)
 	        event.recipes.greate.pressing('diamond', '#forge:cobblestone').circuitNumber(16)
 	        event.recipes.greate.pressing(TieredOutputItem.of('diamond').withChance(0.9).withExtraTierChance(0.1), '#forge:cobblestone')
 	})
@@ -20,7 +20,7 @@
 
     {
       "type": "greate:pressing",
-      "recipeTier": "high",
+      "recipeTier": 3,
       "circuitNumber": 16,
       "ingredients": [
         {
@@ -46,7 +46,7 @@
 ## Item Tags
     {
       "type": "greate:pressing",
-      "recipeTier": "high",
+      "recipeTier": 3,
       "circuitNumber": 16,
       "ingredients": [
         {
