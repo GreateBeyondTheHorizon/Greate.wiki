@@ -8,7 +8,7 @@
 	        event.recipes.greate.pressing(TieredOutputItem.of('diamond').withChance(0.9).withExtraTierChance(0.1), 'dirt')
 	
 	        //Item Tags
-	        event.recipes.greate.pressing('diamond', '#forge:cobblestone').recipeTier('4)
+	        event.recipes.greate.pressing('diamond', '#forge:cobblestone').recipeTier(4)
 	        event.recipes.greate.pressing('diamond', '#forge:cobblestone').circuitNumber(16)
 	        event.recipes.greate.pressing(TieredOutputItem.of('diamond').withChance(0.9).withExtraTierChance(0.1), '#forge:cobblestone')
 	})
