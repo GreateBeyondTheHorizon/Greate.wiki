@@ -5,3 +5,10 @@ If using KubeJS:
 
 If using Datapacks:
 - The [Datapack](https://minecraft.wiki/w/Data_pack) wiki will be of use.
+
+**Note**: If you want recipes with ingredients that have higher stack count than 1, you'll have to use [Gregtech's](https://gregtechceu.github.io/gtceu-modern-docs/Modpacks/Other-Topics/Adding-and-Removing-Recipes/) KubeJS syntax instead.
+- Mechanical Press will inherit from the Bender
+- Mechanical Mixer will inherit from the Mixer
+- Mechanical Saw will inherit from the Cutter
+- Millstones/Crushing Wheels will inherit from the Macerator
+- Unfortunately, this will not work with any Encased Fan recipe subtype.
