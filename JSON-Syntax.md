@@ -24,21 +24,3 @@
 
 ### results
 - JSON Array of outputs as separate JSON Objects.
-
-### extraTierChance
-- Adds a bonus to chance outputs depending on the tier of machine and tier of recipe.
-
-- Must be used in combination with ``chance``.
-
-- Formula: ``extraTierChance`` * (``machineTier`` - ``recipeTier``)
-
-- Example: 
-    - chance: 0.5
-    - extraTierChance: 0.1
-    - machineTier: high
-    - recipeTier: low
-    - 0.1 * (3 - 1) = 0.2 will be added to ``chance`` for the specified chance output.
-
-- Accepts any number between ``0.0`` and ``1.0``, inclusive.
-
-- If this is omitted, no extra bonus will be applied to chance outputs.
