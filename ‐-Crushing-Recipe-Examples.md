@@ -5,12 +5,12 @@
             //Single Items
             event.recipes.greate.crushing('diamond', 'dirt').recipeTier(4)
             event.recipes.greate.crushing('diamond', 'dirt').processingTime(200)
-            event.recipes.greate.crushing(TieredOutputItem.of('diamond').withChance(0.9).withExtraTierChance(0.1), 'dirt')
+            event.recipes.greate.crushing(Item.of('diamond').withChance(0.9), 'dirt')
 
             //Item Tags
             event.recipes.greate.crushing('diamond', '#forge:cobblestone').recipeTier(4)
             event.recipes.greate.crushing('diamond', '#forge:cobblestone').processingTime(200)
-            event.recipes.greate.crushing(TieredOutputItem.of('diamond').withChance(0.9).withExtraTierChance(0.1), '#forge:cobblestone')
+            event.recipes.greate.crushing(Item.of('diamond').withChance(0.9), '#forge:cobblestone')
     })
 
 ***
@@ -36,7 +36,6 @@
         },
         {
           "chance": 0.95,
-          "extraTierChance": 0.05,
           "item": "minecraft:emerald"
         }
       ]
@@ -62,7 +61,6 @@
         },
         {
           "chance": 0.95,
-          "extraTierChance": 0.05,
           "item": "minecraft:emerald"
         }
       ]
