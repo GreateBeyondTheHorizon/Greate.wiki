@@ -8,6 +8,8 @@ If using Datapacks:
 
 **Note**: If you want recipes with ingredients that have higher stack count than 1, you'll have to use [Gregtech's](https://gregtechceu.github.io/GregTech-Modern/Modpacks/Other-Topics/Adding-and-Removing-Recipes/) KubeJS syntax instead.
 
+**Note** If you want to use KubeJS you need to install KubeJS-Create.
+
 If you want certain inherited recipes to be ignored, add either `_manual_only` or `_electric_only` to the end of a recipe id.
 
 - Mechanical Press will inherit from the Bender
