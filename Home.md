@@ -16,4 +16,4 @@ If you want certain inherited recipes to be ignored, add either `_manual_only` o
 - Mechanical Mixer will inherit from the Mixer
 - Mechanical Saw will inherit from the Cutter
 - Millstones/Crushing Wheels will inherit from the Macerator
-- Unfortunately, this will not work with any Encased Fan recipe subtype.
+- Encased Fans will inherit from Splashing/Haunting recipes
